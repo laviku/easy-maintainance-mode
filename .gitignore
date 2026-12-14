@@ -1,48 +1,47 @@
-# WordPress - ignore core, configuration, examples, uploads and logs.
-# https://github.com/github/gitignore/blob/main/WordPress.gitignore
+# .gitignore for a standalone WordPress plugin repository.
+# The repo root is the plugin folder (wp-content/plugins/easy-maintainance-mode),
+# so WordPress core, themes, uploads and wp-config.php are already outside it.
 
-# Core
-#
-# Note: if you want to stage/commit WP core files
-# you can delete this whole section/until Configuration.
-/wp-admin/
-/wp-content/index.php
-/wp-content/languages
-/wp-content/plugins/index.php
-/wp-content/themes/index.php
-/wp-includes/
-/index.php
-/license.txt
-/readme.html
-/wp-*.php
-/xmlrpc.php
+# Dependencies (install with composer / npm instead of committing)
+/vendor/
+/node_modules/
 
-# Configuration
-wp-config.php
+# Build output and release packages
+/build/
+/dist/
+*.zip
 
-# Example themes
-/wp-content/themes/twenty*/
-
-# Example plugin
-/wp-content/plugins/hello.php
-
-# Uploads
-/wp-content/uploads/
-
-# Log files
+# Logs and debug output
 *.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
 
-# htaccess
-/.htaccess
+# Caches from tooling (PHPUnit, PHPCS, PHP-CS-Fixer, ESLint, Stylelint)
+.phpunit.result.cache
+.phpcs.cache
+.php-cs-fixer.cache
+.eslintcache
+.stylelintcache
+/coverage/
 
-# All plugins
-#
-# Note: If you wish to whitelist plugins,
-# uncomment the next line
-#/wp-content/plugins
+# Local tool configuration and environment files
+.env
+.env.*
+!.env.example
+phpcs.xml
+phpunit.xml
+.wp-env.override.json
 
-# All themes
-#
-# Note: If you wish to whitelist themes,
-# uncomment the next line
-#/wp-content/themes
+# Editors and IDEs
+.idea/
+.vscode/
+*.sublime-project
+*.sublime-workspace
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
