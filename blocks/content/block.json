@@ -1,0 +1,28 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "emm/content",
+	"version": "1.0.0",
+	"title": "Content",
+	"category": "easy-maintenance-mode",
+	"icon": "text-page",
+	"description": "A content section with an optional heading. Add any blocks inside it.",
+	"keywords": [ "content", "section", "text", "maintenance" ],
+	"textdomain": "easy-maintainance-mode",
+	"attributes": {
+		"heading": { "type": "string", "default": "" },
+		"width": { "type": "string", "enum": [ "narrow", "wide" ], "default": "narrow" },
+		"textAlign": { "type": "string", "enum": [ "left", "center" ], "default": "center" },
+		"background": { "type": "string", "enum": [ "none", "primary", "secondary", "accent" ], "default": "none" },
+		"align": { "type": "string", "default": "full" }
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "emm-blocks-editor",
+	"editorStyle": "emm-blocks-editor",
+	"style": "emm-blocks",
+	"render": "file:./render.php"
+}

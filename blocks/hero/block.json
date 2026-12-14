@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "emm/hero",
+	"version": "1.0.0",
+	"title": "Hero — Image",
+	"category": "easy-maintenance-mode",
+	"icon": "align-pull-right",
+	"description": "Heading, description, optional button and an image beside the text.",
+	"keywords": [ "hero", "maintenance", "coming soon", "image" ],
+	"textdomain": "easy-maintainance-mode",
+	"attributes": {
+		"heading": { "type": "string", "default": "We’re getting things ready" },
+		"description": { "type": "string", "default": "Our site is getting a fresh coat of paint. We’ll be back online shortly." },
+		"buttonText": { "type": "string", "default": "" },
+		"buttonUrl": { "type": "string", "default": "" },
+		"imageId": { "type": "number", "default": 0 },
+		"imageUrl": { "type": "string", "default": "" },
+		"imageAlt": { "type": "string", "default": "" },
+		"imagePosition": { "type": "string", "enum": [ "left", "right" ], "default": "right" },
+		"background": { "type": "string", "enum": [ "none", "primary", "secondary", "accent" ], "default": "secondary" },
+		"align": { "type": "string", "default": "full" }
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "emm-blocks-editor",
+	"editorStyle": "emm-blocks-editor",
+	"style": "emm-blocks",
+	"render": "file:./render.php"
+}

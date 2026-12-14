@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 520" role="img" aria-label="Illustration of tools and a gear">
+	<rect width="640" height="520" rx="28" fill="#1e1b4b"/>
+	<circle cx="470" cy="120" r="70" fill="#f97316" opacity=".9"/>
+	<circle cx="150" cy="420" r="110" fill="#312e81"/>
+	<g transform="translate(320 270)">
+		<path fill="#f5f3ff" d="M-14-120h28l6 30a92 92 0 0 1 24 10l26-17 20 20-17 26a92 92 0 0 1 10 24l30 6v28l-30 6a92 92 0 0 1-10 24l17 26-20 20-26-17a92 92 0 0 1-24 10l-6 30h-28l-6-30a92 92 0 0 1-24-10l-26 17-20-20 17-26a92 92 0 0 1-10-24l-30-6v-28l30-6a92 92 0 0 1 10-24l-17-26 20-20 26 17a92 92 0 0 1 24-10z"/>
+		<circle r="42" fill="#1e1b4b"/>
+		<circle r="20" fill="#f97316"/>
+	</g>
+	<rect x="70" y="70" width="180" height="16" rx="8" fill="#f5f3ff" opacity=".25"/>
+	<rect x="70" y="102" width="120" height="16" rx="8" fill="#f5f3ff" opacity=".15"/>
+	<rect x="420" y="430" width="150" height="14" rx="7" fill="#f97316" opacity=".6"/>
+</svg>

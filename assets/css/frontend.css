@@ -1,0 +1,98 @@
+/**
+ * Easy Maintenance Mode — maintenance page document and layout templates.
+ */
+
+body.emm-body {
+	margin: 0;
+	min-height: 100vh;
+	font-family: var(--emm-font-body);
+	color: #1f1f24;
+	background: #fff;
+	-webkit-font-smoothing: antialiased;
+}
+
+.emm-body h1,
+.emm-body h2,
+.emm-body h3,
+.emm-body h4,
+.emm-body h5,
+.emm-body h6 {
+	font-family: var(--emm-font-heading);
+}
+
+.emm-main {
+	display: block;
+}
+
+.emm-main__inner > * {
+	margin-top: 0;
+	margin-bottom: 0;
+}
+
+/* Non-plugin blocks get a readable width; plugin blocks span the full page. */
+.emm-main--canvas .emm-main__inner > :not([class*="wp-block-emm-"]):not(.alignfull) {
+	max-width: 720px;
+	margin-inline: auto;
+	padding-inline: 1.25rem;
+}
+
+.emm-main--canvas .emm-main__inner > .alignwide {
+	max-width: 1180px;
+}
+
+/* Centered: one narrow column in the middle of the screen. */
+body.emm-template-centered {
+	background: var(--emm-secondary);
+	color: var(--emm-on-secondary);
+}
+
+.emm-main--centered {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 100vh;
+	padding: 2rem 1.25rem;
+}
+
+.emm-main--centered .emm-main__inner {
+	width: 100%;
+	max-width: 720px;
+}
+
+/* Boxed: content card on the primary color. */
+body.emm-template-boxed {
+	background: var(--emm-primary);
+}
+
+.emm-main--boxed {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	min-height: 100vh;
+	padding: clamp(1rem, 4vw, 4rem);
+}
+
+.emm-main--boxed .emm-main__inner {
+	width: 100%;
+	max-width: 1080px;
+	overflow: hidden;
+	border-radius: 20px;
+	background: #fff;
+	box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.45);
+}
+
+.emm-main--boxed .emm-main__inner > :not([class*="wp-block-emm-"]),
+.emm-main--centered .emm-main__inner > :not([class*="wp-block-emm-"]) {
+	padding-inline: clamp(1.25rem, 4vw, 3rem);
+}
+
+/* Built-in message when no page is selected. */
+.emm-fallback {
+	padding: 6rem 1.5rem;
+	text-align: center;
+}
+
+.emm-fallback h1 {
+	font-size: clamp(2.25rem, 5vw, 3.5rem);
+	margin: 0 0 0.5em;
+}
