@@ -1,0 +1,34 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "emm/subscribe",
+	"version": "1.0.0",
+	"title": "Subscription Form",
+	"category": "easy-maintenance-mode",
+	"icon": "email-alt",
+	"description": "Collect emails with a Contact Form 7 form, a Brevo form or your own HTML form.",
+	"keywords": [ "form", "subscribe", "newsletter", "brevo", "contact form 7", "email" ],
+	"textdomain": "easy-maintainance-mode",
+	"attributes": {
+		"heading": { "type": "string", "default": "Be the first to know" },
+		"description": { "type": "string", "default": "Leave your email and we’ll let you know as soon as we’re back." },
+		"formType": { "type": "string", "enum": [ "html", "cf7", "brevo" ], "default": "html" },
+		"cf7Id": { "type": "number", "default": 0 },
+		"brevoId": { "type": "number", "default": 0 },
+		"html": {
+			"type": "string",
+			"default": "<form class=\"emm-form\" action=\"#\" method=\"post\">\n\t<label class=\"screen-reader-text\" for=\"emm-email\">Email address</label>\n\t<input id=\"emm-email\" type=\"email\" name=\"email\" placeholder=\"you@example.com\" required />\n\t<button type=\"submit\">Notify me</button>\n</form>"
+		},
+		"background": { "type": "string", "enum": [ "none", "primary", "secondary", "accent" ], "default": "secondary" },
+		"align": { "type": "string", "default": "full" }
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "emm-blocks-editor",
+	"editorStyle": "emm-blocks-editor",
+	"style": "emm-blocks",
+	"render": "file:./render.php"
+}

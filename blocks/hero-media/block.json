@@ -1,0 +1,37 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "emm/hero-media",
+	"version": "1.0.0",
+	"title": "Hero — Background Media",
+	"category": "easy-maintenance-mode",
+	"icon": "format-video",
+	"description": "Heading and description over a background image or video with a color overlay.",
+	"keywords": [ "hero", "video", "background", "cover", "maintenance" ],
+	"textdomain": "easy-maintainance-mode",
+	"attributes": {
+		"heading": { "type": "string", "default": "Something new is on the way" },
+		"description": { "type": "string", "default": "We’re working behind the scenes on a better experience. Check back soon." },
+		"buttonText": { "type": "string", "default": "" },
+		"buttonUrl": { "type": "string", "default": "" },
+		"mediaType": { "type": "string", "enum": [ "image", "video" ], "default": "image" },
+		"mediaId": { "type": "number", "default": 0 },
+		"mediaUrl": { "type": "string", "default": "" },
+		"posterUrl": { "type": "string", "default": "" },
+		"overlay": { "type": "string", "enum": [ "primary", "secondary", "accent", "black" ], "default": "primary" },
+		"overlayOpacity": { "type": "number", "default": 60 },
+		"minHeight": { "type": "number", "default": 85 },
+		"contentAlign": { "type": "string", "enum": [ "left", "center" ], "default": "center" },
+		"textColor": { "type": "string", "enum": [ "light", "dark" ], "default": "light" },
+		"align": { "type": "string", "default": "full" }
+	},
+	"supports": {
+		"html": false,
+		"anchor": true,
+		"align": [ "wide", "full" ]
+	},
+	"editorScript": "emm-blocks-editor",
+	"editorStyle": "emm-blocks-editor",
+	"style": "emm-blocks",
+	"render": "file:./render.php"
+}
